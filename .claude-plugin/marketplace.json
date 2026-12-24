@@ -1,0 +1,22 @@
+{
+  "name": "cmn-career-match-navigator",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "Searches jobs, tailors your CV without inventing facts and tracks applications. Your data stays on your computer."
+  },
+  "plugins": [
+    {
+      "name": "cmn",
+      "source": "./",
+      "description": "Career Match Navigator (CMN): Busca de vagas, currículo sob medida e painel das candidaturas",
+      "keywords": [
+        "job-search",
+        "resume",
+        "ats",
+        "career"
+      ]
+    }
+  ]
+}

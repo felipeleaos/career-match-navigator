@@ -1,0 +1,18 @@
+{
+  "name": "cmn",
+  "version": "0.0.1",
+  "description": "Career Match Navigator (CMN): Busca de vagas, currículo sob medida e painel das candidaturas",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/felipeleaos/cmn-career-match-navigator",
+  "repository": "https://github.com/felipeleaos/cmn-career-match-navigator",
+  "keywords": [
+    "job-search",
+    "resume",
+    "ats",
+    "career"
+  ],
+  "displayName": "Career Match Navigator"
+}
